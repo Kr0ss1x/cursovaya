@@ -1,0 +1,1 @@
+window.addEventListener('DOMContentLoaded',()=>{const flashes=document.querySelectorAll('.flash');setTimeout(()=>{flashes.forEach(el=>{el.style.transition='opacity 0.5s ease';el.style.opacity='0';setTimeout(()=>el.remove(),500);});},3500);});
